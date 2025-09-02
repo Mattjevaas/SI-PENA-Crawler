@@ -1,0 +1,3109 @@
+{
+  "provinces": [
+    {
+      "no": 1,
+      "name": "Aceh",
+      "href": "data-lembaga-provinsi.php?p=11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=11"
+    },
+    {
+      "no": 2,
+      "name": "Bali",
+      "href": "data-lembaga-provinsi.php?p=51",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=51"
+    },
+    {
+      "no": 3,
+      "name": "Banten",
+      "href": "data-lembaga-provinsi.php?p=36",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=36"
+    },
+    {
+      "no": 4,
+      "name": "Bengkulu",
+      "href": "data-lembaga-provinsi.php?p=17",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=17"
+    },
+    {
+      "no": 5,
+      "name": "Daerah Istimewa Yogyakarta",
+      "href": "data-lembaga-provinsi.php?p=34",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=34"
+    },
+    {
+      "no": 6,
+      "name": "Dki Jakarta",
+      "href": "data-lembaga-provinsi.php?p=31",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=31"
+    },
+    {
+      "no": 7,
+      "name": "Gorontalo",
+      "href": "data-lembaga-provinsi.php?p=53.15.05.2",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=53.15.05.2"
+    },
+    {
+      "no": 8,
+      "name": "Jambi",
+      "href": "data-lembaga-provinsi.php?p=15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=15"
+    },
+    {
+      "no": 9,
+      "name": "Jawa Barat",
+      "href": "data-lembaga-provinsi.php?p=32",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=32"
+    },
+    {
+      "no": 10,
+      "name": "Jawa Tengah",
+      "href": "data-lembaga-provinsi.php?p=33",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=33"
+    },
+    {
+      "no": 11,
+      "name": "Jawa Timur",
+      "href": "data-lembaga-provinsi.php?p=35",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=35"
+    },
+    {
+      "no": 12,
+      "name": "Kalimantan Barat",
+      "href": "data-lembaga-provinsi.php?p=61",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=61"
+    },
+    {
+      "no": 13,
+      "name": "Kalimantan Selatan",
+      "href": "data-lembaga-provinsi.php?p=63",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=63"
+    },
+    {
+      "no": 14,
+      "name": "Kalimantan Tengah",
+      "href": "data-lembaga-provinsi.php?p=62",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=62"
+    },
+    {
+      "no": 15,
+      "name": "Kalimantan Timur",
+      "href": "data-lembaga-provinsi.php?p=64",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=64"
+    },
+    {
+      "no": 16,
+      "name": "Kalimantan Utara",
+      "href": "data-lembaga-provinsi.php?p=65",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=65"
+    },
+    {
+      "no": 17,
+      "name": "Kepulauan Bangka Belitung",
+      "href": "data-lembaga-provinsi.php?p=19",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=19"
+    },
+    {
+      "no": 18,
+      "name": "Kepulauan Riau",
+      "href": "data-lembaga-provinsi.php?p=21",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=21"
+    },
+    {
+      "no": 19,
+      "name": "Lampung",
+      "href": "data-lembaga-provinsi.php?p=18",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=18"
+    },
+    {
+      "no": 20,
+      "name": "Maluku",
+      "href": "data-lembaga-provinsi.php?p=81",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=81"
+    },
+    {
+      "no": 21,
+      "name": "Maluku Utara",
+      "href": "data-lembaga-provinsi.php?p=82",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=82"
+    },
+    {
+      "no": 22,
+      "name": "Nusa Tenggara Barat",
+      "href": "data-lembaga-provinsi.php?p=52",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=52"
+    },
+    {
+      "no": 23,
+      "name": "Nusa Tenggara Timur",
+      "href": "data-lembaga-provinsi.php?p=53",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=53"
+    },
+    {
+      "no": 24,
+      "name": "Papua",
+      "href": "data-lembaga-provinsi.php?p=91",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=91"
+    },
+    {
+      "no": 25,
+      "name": "Papua Barat",
+      "href": "data-lembaga-provinsi.php?p=92",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=92"
+    },
+    {
+      "no": 26,
+      "name": "Papua Barat Daya",
+      "href": "data-lembaga-provinsi.php?p=96",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=96"
+    },
+    {
+      "no": 27,
+      "name": "Papua Selatan",
+      "href": "data-lembaga-provinsi.php?p=93",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=93"
+    },
+    {
+      "no": 28,
+      "name": "Papua Tengah",
+      "href": "data-lembaga-provinsi.php?p=94",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=94"
+    },
+    {
+      "no": 29,
+      "name": "Riau",
+      "href": "data-lembaga-provinsi.php?p=14",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=14"
+    },
+    {
+      "no": 30,
+      "name": "Sulawesi Barat",
+      "href": "data-lembaga-provinsi.php?p=76",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=76"
+    },
+    {
+      "no": 31,
+      "name": "Sulawesi Selatan",
+      "href": "data-lembaga-provinsi.php?p=73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=73"
+    },
+    {
+      "no": 32,
+      "name": "Sulawesi Tengah",
+      "href": "data-lembaga-provinsi.php?p=72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=72"
+    },
+    {
+      "no": 33,
+      "name": "Sulawesi Tenggara",
+      "href": "data-lembaga-provinsi.php?p=74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=74"
+    },
+    {
+      "no": 34,
+      "name": "Sulawesi Utara",
+      "href": "data-lembaga-provinsi.php?p=71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=71"
+    },
+    {
+      "no": 35,
+      "name": "Sumatera Barat",
+      "href": "data-lembaga-provinsi.php?p=13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=13"
+    },
+    {
+      "no": 36,
+      "name": "Sumatera Selatan",
+      "href": "data-lembaga-provinsi.php?p=16",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=16"
+    },
+    {
+      "no": 37,
+      "name": "Sumatera Utara",
+      "href": "data-lembaga-provinsi.php?p=12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=12"
+    }
+  ],
+  "kabupaten_kota": [
+    {
+      "no": 1,
+      "name": "Kabupaten Aceh Barat Daya",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.12",
+      "province": "Aceh"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Aceh Besar",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.06",
+      "province": "Aceh"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Aceh Selatan",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.01",
+      "province": "Aceh"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Aceh Singkil",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.10",
+      "province": "Aceh"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Aceh Tamiang",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.16",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.16",
+      "province": "Aceh"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Aceh Tengah",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.04",
+      "province": "Aceh"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Aceh Tenggara",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.02",
+      "province": "Aceh"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Aceh Timur",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.03",
+      "province": "Aceh"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Aceh Utara",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.08",
+      "province": "Aceh"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Bener Meriah",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.17",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.17",
+      "province": "Aceh"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Bireuen",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.11",
+      "province": "Aceh"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Gayo Lues",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.13",
+      "province": "Aceh"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Nagan Raya",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.15",
+      "province": "Aceh"
+    },
+    {
+      "no": 14,
+      "name": "Kabupaten Pidie",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.07",
+      "province": "Aceh"
+    },
+    {
+      "no": 15,
+      "name": "Kabupaten Simeulue",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.09",
+      "province": "Aceh"
+    },
+    {
+      "no": 16,
+      "name": "Kota Banda Aceh",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.71",
+      "province": "Aceh"
+    },
+    {
+      "no": 17,
+      "name": "Kota Langsa",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.74",
+      "province": "Aceh"
+    },
+    {
+      "no": 18,
+      "name": "Kota Lhokseumawe",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.73",
+      "province": "Aceh"
+    },
+    {
+      "no": 19,
+      "name": "Kota Sabang",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.72",
+      "province": "Aceh"
+    },
+    {
+      "no": 20,
+      "name": "Kota Subulussalam",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.75",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.75",
+      "province": "Aceh"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Badung",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.03",
+      "province": "Bali"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Buleleng",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.08",
+      "province": "Bali"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Jembrana",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.01",
+      "province": "Bali"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Karangasem",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.07",
+      "province": "Bali"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Klungkung",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.05",
+      "province": "Bali"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Tabanan",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.02",
+      "province": "Bali"
+    },
+    {
+      "no": 7,
+      "name": "Kota Denpasar",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.71",
+      "province": "Bali"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Lebak",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.02",
+      "province": "Banten"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Pandeglang",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.01",
+      "province": "Banten"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Serang",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.04",
+      "province": "Banten"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Tangerang",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.03",
+      "province": "Banten"
+    },
+    {
+      "no": 5,
+      "name": "Kota Cilegon",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.72",
+      "province": "Banten"
+    },
+    {
+      "no": 6,
+      "name": "Kota Serang",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.73",
+      "province": "Banten"
+    },
+    {
+      "no": 7,
+      "name": "Kota Tangerang",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.71",
+      "province": "Banten"
+    },
+    {
+      "no": 8,
+      "name": "Kota Tangerang Selatan",
+      "href": "data-lembaga-kotakab.php?p=36&kk=36.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=36&kk=36.74",
+      "province": "Banten"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bengkulu Selatan",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.01",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Bengkulu Tengah",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.09",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Bengkulu Utara",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.03",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Kaur",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.04",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Kepahiang",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.08",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Lebong",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.07",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Muko Muko",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.06",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Rejang Lebong",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.02",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Seluma",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.05",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 10,
+      "name": "Kota Bengkulu",
+      "href": "data-lembaga-kotakab.php?p=17&kk=17.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=17&kk=17.71",
+      "province": "Bengkulu"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bantul",
+      "href": "data-lembaga-kotakab.php?p=34&kk=34.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=34&kk=34.02",
+      "province": "Daerah Istimewa Yogyakarta"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Gunungkidul",
+      "href": "data-lembaga-kotakab.php?p=34&kk=34.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=34&kk=34.03",
+      "province": "Daerah Istimewa Yogyakarta"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Kulon Progo",
+      "href": "data-lembaga-kotakab.php?p=34&kk=34.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=34&kk=34.01",
+      "province": "Daerah Istimewa Yogyakarta"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Sleman",
+      "href": "data-lembaga-kotakab.php?p=34&kk=34.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=34&kk=34.04",
+      "province": "Daerah Istimewa Yogyakarta"
+    },
+    {
+      "no": 5,
+      "name": "Kota Yogyakarta",
+      "href": "data-lembaga-kotakab.php?p=34&kk=34.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=34&kk=34.71",
+      "province": "Daerah Istimewa Yogyakarta"
+    },
+    {
+      "no": 1,
+      "name": "Kota Adm. Jakarta Barat",
+      "href": "data-lembaga-kotakab.php?p=31&kk=31.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=31&kk=31.73",
+      "province": "Dki Jakarta"
+    },
+    {
+      "no": 2,
+      "name": "Kota Adm. Jakarta Pusat",
+      "href": "data-lembaga-kotakab.php?p=31&kk=31.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=31&kk=31.71",
+      "province": "Dki Jakarta"
+    },
+    {
+      "no": 3,
+      "name": "Kota Adm. Jakarta Selatan",
+      "href": "data-lembaga-kotakab.php?p=31&kk=31.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=31&kk=31.74",
+      "province": "Dki Jakarta"
+    },
+    {
+      "no": 4,
+      "name": "Kota Adm. Jakarta Timur",
+      "href": "data-lembaga-kotakab.php?p=31&kk=31.75",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=31&kk=31.75",
+      "province": "Dki Jakarta"
+    },
+    {
+      "no": 5,
+      "name": "Kota Adm. Jakarta Utara",
+      "href": "data-lembaga-kotakab.php?p=31&kk=31.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=31&kk=31.72",
+      "province": "Dki Jakarta"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Batanghari",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.04",
+      "province": "Jambi"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Bungo",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.08",
+      "province": "Jambi"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Kerinci",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.01",
+      "province": "Jambi"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Merangin",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.02",
+      "province": "Jambi"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Muaro Jambi",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.05",
+      "province": "Jambi"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Sarolangun",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.03",
+      "province": "Jambi"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Tanjung Jabung Barat",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.06",
+      "province": "Jambi"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Tanjung Jabung Timur",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.07",
+      "province": "Jambi"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Tebo",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.09",
+      "province": "Jambi"
+    },
+    {
+      "no": 10,
+      "name": "Kota Jambi",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.71",
+      "province": "Jambi"
+    },
+    {
+      "no": 11,
+      "name": "Kota Sungai Penuh",
+      "href": "data-lembaga-kotakab.php?p=15&kk=15.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=15&kk=15.72",
+      "province": "Jambi"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bandung",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.04",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Bandung Barat",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.17",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.17",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Bekasi",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.16",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.16",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Bogor",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.01",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Ciamis",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.07",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Cianjur",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.03",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Cirebon",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.09",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Garut",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.05",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Indramayu",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.12",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Karawang",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.15",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Kuningan",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.08",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Majalengka",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.10",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Pangandaran",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.18",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.18",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 14,
+      "name": "Kabupaten Purwakarta",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.14",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.14",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 15,
+      "name": "Kabupaten Subang",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.13",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 16,
+      "name": "Kabupaten Sukabumi",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.02",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 17,
+      "name": "Kabupaten Sumedang",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.11",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 18,
+      "name": "Kabupaten Tasikmalaya",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.06",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 19,
+      "name": "Kota Bandung",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.73",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 20,
+      "name": "Kota Bekasi",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.75",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.75",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 21,
+      "name": "Kota Bogor",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.71",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 22,
+      "name": "Kota Cimahi",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.77",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.77",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 23,
+      "name": "Kota Cirebon",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.74",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 24,
+      "name": "Kota Depok",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.76",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.76",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 25,
+      "name": "Kota Sukabumi",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.72",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 26,
+      "name": "Kota Tasikmalaya",
+      "href": "data-lembaga-kotakab.php?p=32&kk=32.78",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=32&kk=32.78",
+      "province": "Jawa Barat"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Banjarnegara",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.04",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Banyumas",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.02",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Batang",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.25",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.25",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Blora",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.16",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.16",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Boyolali",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.09",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Brebes",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.29",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.29",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Cilacap",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.01",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Demak",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.21",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.21",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Grobogan",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.15",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Jepara",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.20",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.20",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Karanganyar",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.13",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Kebumen",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.05",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Kendal",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.24",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.24",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 14,
+      "name": "Kabupaten Klaten",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.10",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 15,
+      "name": "Kabupaten Kudus",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.19",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.19",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 16,
+      "name": "Kabupaten Magelang",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.08",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 17,
+      "name": "Kabupaten Pati",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.18",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.18",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 18,
+      "name": "Kabupaten Pekalongan",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.26",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.26",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 19,
+      "name": "Kabupaten Pemalang",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.27",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.27",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 20,
+      "name": "Kabupaten Purbalingga",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.03",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 21,
+      "name": "Kabupaten Purworejo",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.06",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 22,
+      "name": "Kabupaten Rembang",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.17",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.17",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 23,
+      "name": "Kabupaten Semarang",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.22",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.22",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 24,
+      "name": "Kabupaten Sragen",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.14",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.14",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 25,
+      "name": "Kabupaten Sukoharjo",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.11",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 26,
+      "name": "Kabupaten Tegal",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.28",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.28",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 27,
+      "name": "Kabupaten Temanggung",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.23",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.23",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 28,
+      "name": "Kabupaten Wonogiri",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.12",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 29,
+      "name": "Kabupaten Wonosobo",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.07",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 30,
+      "name": "Kota Magelang",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.71",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 31,
+      "name": "Kota Pekalongan",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.75",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.75",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 32,
+      "name": "Kota Salatiga",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.73",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 33,
+      "name": "Kota Semarang",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.74",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 34,
+      "name": "Kota Surakarta",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.72",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 35,
+      "name": "Kota Tegal",
+      "href": "data-lembaga-kotakab.php?p=33&kk=33.76",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=33&kk=33.76",
+      "province": "Jawa Tengah"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bangkalan",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.26",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.26",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Banyuwangi",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.10",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Blitar",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.05",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Bojonegoro",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.22",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.22",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Bondowoso",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.11",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Gresik",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.25",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.25",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Jember",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.09",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Jombang",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.17",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.17",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Kediri",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.06",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Lamongan",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.24",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.24",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Lumajang",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.08",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Madiun",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.19",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.19",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Magetan",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.20",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.20",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 14,
+      "name": "Kabupaten Malang",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.07",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 15,
+      "name": "Kabupaten Mojokerto",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.16",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.16",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 16,
+      "name": "Kabupaten Nganjuk",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.18",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.18",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 17,
+      "name": "Kabupaten Ngawi",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.21",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.21",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 18,
+      "name": "Kabupaten Pacitan",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.01",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 19,
+      "name": "Kabupaten Pamekasan",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.28",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.28",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 20,
+      "name": "Kabupaten Pasuruan",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.14",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.14",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 21,
+      "name": "Kabupaten Ponorogo",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.02",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 22,
+      "name": "Kabupaten Probolinggo",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.13",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 23,
+      "name": "Kabupaten Sampang",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.27",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.27",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 24,
+      "name": "Kabupaten Sidoarjo",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.15",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 25,
+      "name": "Kabupaten Situbondo",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.12",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 26,
+      "name": "Kabupaten Sumenep",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.29",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.29",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 27,
+      "name": "Kabupaten Trenggalek",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.03",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 28,
+      "name": "Kabupaten Tuban",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.23",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.23",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 29,
+      "name": "Kabupaten Tulungagung",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.04",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 30,
+      "name": "Kota Batu",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.79",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.79",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 31,
+      "name": "Kota Blitar",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.72",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 32,
+      "name": "Kota Kediri",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.71",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 33,
+      "name": "Kota Madiun",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.77",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.77",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 34,
+      "name": "Kota Malang",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.73",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 35,
+      "name": "Kota Mojokerto",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.76",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.76",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 36,
+      "name": "Kota Pasuruan",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.75",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.75",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 37,
+      "name": "Kota Probolinggo",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.74",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 38,
+      "name": "Kota Surabaya",
+      "href": "data-lembaga-kotakab.php?p=35&kk=35.78",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=35&kk=35.78",
+      "province": "Jawa Timur"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bengkayang",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.07",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Kapuas Hulu",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.06",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Ketapang",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.04",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Kubu Raya",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.12",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Landak",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.08",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Melawi",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.10",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Mempawah",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.02",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Sambas",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.01",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Sanggau",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.03",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Sintang",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.05",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 11,
+      "name": "Kota Pontianak",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.71",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 12,
+      "name": "Kota Singkawang",
+      "href": "data-lembaga-kotakab.php?p=61&kk=61.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=61&kk=61.72",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Balangan",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.11",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Banjar",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.03",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Barito Kuala",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.04",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Hulu Sungai Selatan",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.06",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Hulu Sungai Tengah",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.07",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Hulu Sungai Utara",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.08",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Kotabaru",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.02",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Tabalong",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.09",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Tanah Bumbu",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.10",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Tanah Laut",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.01",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Tapin",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.05",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 12,
+      "name": "Kota Banjarbaru",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.72",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 13,
+      "name": "Kota Banjarmasin",
+      "href": "data-lembaga-kotakab.php?p=63&kk=63.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=63&kk=63.71",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Barito Selatan",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.04",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Barito Timur",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.13",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Barito Utara",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.05",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Kapuas",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.03",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Katingan",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.06",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Kotawaringin Barat",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.01",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Kotawaringin Timur",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.02",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Murung Raya",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.12",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Pulang Pisau",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.11",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Seruyan",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.07",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 11,
+      "name": "Kota Palangkaraya",
+      "href": "data-lembaga-kotakab.php?p=62&kk=62.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=62&kk=62.71",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Berau",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.03",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Kutai Barat",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.07",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Kutai Kartanegara",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.02",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Kutai Timur",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.08",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Paser",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.01",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Penajam Paser Utara",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.09",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 7,
+      "name": "Kota Balikpapan",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.71",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 8,
+      "name": "Kota Bontang",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.74",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 9,
+      "name": "Kota Samarinda",
+      "href": "data-lembaga-kotakab.php?p=64&kk=64.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=64&kk=64.72",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bulungan",
+      "href": "data-lembaga-kotakab.php?p=65&kk=65.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=65&kk=65.01",
+      "province": "Kalimantan Utara"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Malinau",
+      "href": "data-lembaga-kotakab.php?p=65&kk=65.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=65&kk=65.02",
+      "province": "Kalimantan Utara"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Nunukan",
+      "href": "data-lembaga-kotakab.php?p=65&kk=65.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=65&kk=65.03",
+      "province": "Kalimantan Utara"
+    },
+    {
+      "no": 4,
+      "name": "Kota Tarakan",
+      "href": "data-lembaga-kotakab.php?p=65&kk=65.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=65&kk=65.71",
+      "province": "Kalimantan Utara"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bangka",
+      "href": "data-lembaga-kotakab.php?p=19&kk=19.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=19&kk=19.01",
+      "province": "Kepulauan Bangka Belitung"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Bangka Barat",
+      "href": "data-lembaga-kotakab.php?p=19&kk=19.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=19&kk=19.05",
+      "province": "Kepulauan Bangka Belitung"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Bangka Selatan",
+      "href": "data-lembaga-kotakab.php?p=19&kk=19.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=19&kk=19.03",
+      "province": "Kepulauan Bangka Belitung"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Bangka Tengah",
+      "href": "data-lembaga-kotakab.php?p=19&kk=19.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=19&kk=19.04",
+      "province": "Kepulauan Bangka Belitung"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Belitung",
+      "href": "data-lembaga-kotakab.php?p=19&kk=19.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=19&kk=19.02",
+      "province": "Kepulauan Bangka Belitung"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Belitung Timur",
+      "href": "data-lembaga-kotakab.php?p=19&kk=19.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=19&kk=19.06",
+      "province": "Kepulauan Bangka Belitung"
+    },
+    {
+      "no": 7,
+      "name": "Kota Pangkal Pinang",
+      "href": "data-lembaga-kotakab.php?p=19&kk=19.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=19&kk=19.71",
+      "province": "Kepulauan Bangka Belitung"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bintan",
+      "href": "data-lembaga-kotakab.php?p=21&kk=21.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=21&kk=21.01",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Karimun",
+      "href": "data-lembaga-kotakab.php?p=21&kk=21.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=21&kk=21.02",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Lingga",
+      "href": "data-lembaga-kotakab.php?p=21&kk=21.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=21&kk=21.04",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Natuna",
+      "href": "data-lembaga-kotakab.php?p=21&kk=21.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=21&kk=21.03",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "no": 5,
+      "name": "Kota Batam",
+      "href": "data-lembaga-kotakab.php?p=21&kk=21.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=21&kk=21.71",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "no": 6,
+      "name": "Kota Tanjung Pinang",
+      "href": "data-lembaga-kotakab.php?p=21&kk=21.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=21&kk=21.72",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Lampung Barat",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.04",
+      "province": "Lampung"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Lampung Selatan",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.01",
+      "province": "Lampung"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Lampung Tengah",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.02",
+      "province": "Lampung"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Lampung Timur",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.07",
+      "province": "Lampung"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Lampung Utara",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.03",
+      "province": "Lampung"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Mesuji",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.11",
+      "province": "Lampung"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Pesawaran",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.09",
+      "province": "Lampung"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Pesisir Barat",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.13",
+      "province": "Lampung"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Pringsewu",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.10",
+      "province": "Lampung"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Tanggamus",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.06",
+      "province": "Lampung"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Tulang Bawang",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.05",
+      "province": "Lampung"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Tulang Bawang Barat",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.12",
+      "province": "Lampung"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Way Kanan",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.08",
+      "province": "Lampung"
+    },
+    {
+      "no": 14,
+      "name": "Kota Bandar Lampung",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.71",
+      "province": "Lampung"
+    },
+    {
+      "no": 15,
+      "name": "Kota Metro",
+      "href": "data-lembaga-kotakab.php?p=18&kk=18.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=18&kk=18.72",
+      "province": "Lampung"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Buru Selatan",
+      "href": "data-lembaga-kotakab.php?p=81&kk=81.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=81&kk=81.09",
+      "province": "Maluku"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Maluku Tengah",
+      "href": "data-lembaga-kotakab.php?p=81&kk=81.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=81&kk=81.01",
+      "province": "Maluku"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Maluku Tenggara",
+      "href": "data-lembaga-kotakab.php?p=81&kk=81.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=81&kk=81.02",
+      "province": "Maluku"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Seram Bagian Barat",
+      "href": "data-lembaga-kotakab.php?p=81&kk=81.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=81&kk=81.06",
+      "province": "Maluku"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Seram Bagian Timur",
+      "href": "data-lembaga-kotakab.php?p=81&kk=81.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=81&kk=81.05",
+      "province": "Maluku"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Halmahera Barat",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.01",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Halmahera Selatan",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.04",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Halmahera Tengah",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.02",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Halmahera Timur",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.06",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten halmahera Utara",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.03",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Pulau Morotai",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.07",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 7,
+      "name": "Kota Ternate",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.71",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 8,
+      "name": "Kota Tidore Kepulauan",
+      "href": "data-lembaga-kotakab.php?p=82&kk=82.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=82&kk=82.72",
+      "province": "Maluku Utara"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bima",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.06",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Dompu",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.05",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Lombok Barat",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.01",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Lombok Tengah",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.02",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Lombok Timur",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.03",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Lombok Utara",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.08",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Sumbawa",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.04",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Sumbawa Barat",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.07",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 9,
+      "name": "Kota Bima",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.72",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 10,
+      "name": "Kota Mataram",
+      "href": "data-lembaga-kotakab.php?p=52&kk=52.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=52&kk=52.71",
+      "province": "Nusa Tenggara Barat"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Alor",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.05",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Belu",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.04",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Ende",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.08",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Flores Timur",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.06",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Manggarai Barat",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.15",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Ngada",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.09",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Sikka",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.07",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Sumba Barat",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.12",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 9,
+      "name": "Kota Kupang",
+      "href": "data-lembaga-kotakab.php?p=53&kk=53.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=53&kk=53.71",
+      "province": "Nusa Tenggara Timur"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Biak Numfor",
+      "href": "data-lembaga-kotakab.php?p=91&kk=91.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=91&kk=91.06",
+      "province": "Papua"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Jayapura",
+      "href": "data-lembaga-kotakab.php?p=91&kk=91.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=91&kk=91.03",
+      "province": "Papua"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Keerom",
+      "href": "data-lembaga-kotakab.php?p=91&kk=91.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=91&kk=91.11",
+      "province": "Papua"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Kepulauan Yapen",
+      "href": "data-lembaga-kotakab.php?p=91&kk=91.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=91&kk=91.05",
+      "province": "Papua"
+    },
+    {
+      "no": 5,
+      "name": "Kota Jayapura",
+      "href": "data-lembaga-kotakab.php?p=91&kk=91.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=91&kk=91.71",
+      "province": "Papua"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Kaimana",
+      "href": "data-lembaga-kotakab.php?p=92&kk=92.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=92&kk=92.08",
+      "province": "Papua Barat"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Manokwari",
+      "href": "data-lembaga-kotakab.php?p=92&kk=92.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=92&kk=92.02",
+      "province": "Papua Barat"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Raja Ampat",
+      "href": "data-lembaga-kotakab.php?p=92&kk=92.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=92&kk=92.05",
+      "province": "Papua Barat"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Sorong",
+      "href": "data-lembaga-kotakab.php?p=92&kk=92.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=92&kk=92.01",
+      "province": "Papua Barat"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Sorong Selatan",
+      "href": "data-lembaga-kotakab.php?p=92&kk=92.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=92&kk=92.04",
+      "province": "Papua Barat"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Teluk Bintuni",
+      "href": "data-lembaga-kotakab.php?p=92&kk=92.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=92&kk=92.06",
+      "province": "Papua Barat"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Raja Ampat",
+      "href": "data-lembaga-kotakab.php?p=96&kk=96.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=96&kk=96.05",
+      "province": "Papua Barat Daya"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Merauke",
+      "href": "data-lembaga-kotakab.php?p=93&kk=93.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=93&kk=93.01",
+      "province": "Papua Selatan"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Mimika",
+      "href": "data-lembaga-kotakab.php?p=94&kk=94.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=94&kk=94.04",
+      "province": "Papua Tengah"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Nabire",
+      "href": "data-lembaga-kotakab.php?p=94&kk=94.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=94&kk=94.01",
+      "province": "Papua Tengah"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bengkalis",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.03",
+      "province": "Riau"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Indragiri Hilir",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.04",
+      "province": "Riau"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Indragiri Hulu",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.02",
+      "province": "Riau"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Kampar",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.01",
+      "province": "Riau"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Kepulauan Meranti",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.10",
+      "province": "Riau"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Kuantan Singingi",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.09",
+      "province": "Riau"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Pelalawan",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.05",
+      "province": "Riau"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Rokan Hilir",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.07",
+      "province": "Riau"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Rokan Hulu",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.06",
+      "province": "Riau"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Siak",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.08",
+      "province": "Riau"
+    },
+    {
+      "no": 11,
+      "name": "Kota Dumai",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.72",
+      "province": "Riau"
+    },
+    {
+      "no": 12,
+      "name": "Kota Pekanbaru",
+      "href": "data-lembaga-kotakab.php?p=14&kk=14.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=14&kk=14.71",
+      "province": "Riau"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Majene",
+      "href": "data-lembaga-kotakab.php?p=76&kk=76.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=76&kk=76.05",
+      "province": "Sulawesi Barat"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Mamuju",
+      "href": "data-lembaga-kotakab.php?p=76&kk=76.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=76&kk=76.02",
+      "province": "Sulawesi Barat"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Mamuju Tengah",
+      "href": "data-lembaga-kotakab.php?p=76&kk=76.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=76&kk=76.06",
+      "province": "Sulawesi Barat"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Pasangkayu",
+      "href": "data-lembaga-kotakab.php?p=76&kk=76.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=76&kk=76.01",
+      "province": "Sulawesi Barat"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Polewali Mandar",
+      "href": "data-lembaga-kotakab.php?p=76&kk=76.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=76&kk=76.04",
+      "province": "Sulawesi Barat"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bantaeng",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.03",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Barru",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.11",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Bone",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.08",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Bulukumba",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.02",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Enrekang",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.16",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.16",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Gowa",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.06",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Jeneponto",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.04",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Kepulauan Selayar",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.01",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Luwu",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.17",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.17",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Luwu Timur",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.24",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.24",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Luwu Utara",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.22",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.22",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Maros",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.09",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Pangkajene Kepulauan",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.10",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 14,
+      "name": "Kabupaten Pinrang",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.15",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 15,
+      "name": "Kabupaten Sidenreng Rappang",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.14",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.14",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 16,
+      "name": "Kabupaten Sinjai",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.07",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 17,
+      "name": "Kabupaten Soppeng",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.12",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 18,
+      "name": "Kabupaten Takalar",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.05",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 19,
+      "name": "Kabupaten Tana Toraja",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.18",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.18",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 20,
+      "name": "Kabupaten Toraja Utara",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.26",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.26",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 21,
+      "name": "Kabupaten Wajo",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.13",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 22,
+      "name": "Kota Makassar",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.71",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 23,
+      "name": "Kota Palopo",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.73",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 24,
+      "name": "Kota Pare Pare",
+      "href": "data-lembaga-kotakab.php?p=73&kk=73.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=73&kk=73.72",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Banggai",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.01",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Banggai Kepulauan",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.07",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Buol",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.05",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Donggala",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.03",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Parigi Moutong",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.08",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Poso",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.02",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Sigi",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.10",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 8,
+      "name": "Kota Palu",
+      "href": "data-lembaga-kotakab.php?p=72&kk=72.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=72&kk=72.71",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bombana",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.06",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Kolaka",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.01",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Kolaka Utara",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.08",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Konawe",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.02",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Konawe Selatan",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.05",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Muna",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.03",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Muna Barat",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.13",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 8,
+      "name": "Kota Kendari",
+      "href": "data-lembaga-kotakab.php?p=74&kk=74.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=74&kk=74.71",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Bolaang Mongondow",
+      "href": "data-lembaga-kotakab.php?p=71&kk=71.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=71&kk=71.01",
+      "province": "Sulawesi Utara"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Bolaang Mongondow Selatan",
+      "href": "data-lembaga-kotakab.php?p=71&kk=71.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=71&kk=71.11",
+      "province": "Sulawesi Utara"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Bolaang Mongondow Timur",
+      "href": "data-lembaga-kotakab.php?p=71&kk=71.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=71&kk=71.10",
+      "province": "Sulawesi Utara"
+    },
+    {
+      "no": 4,
+      "name": "Kota Bitung",
+      "href": "data-lembaga-kotakab.php?p=71&kk=71.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=71&kk=71.72",
+      "province": "Sulawesi Utara"
+    },
+    {
+      "no": 5,
+      "name": "Kota Kotamobagu",
+      "href": "data-lembaga-kotakab.php?p=71&kk=71.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=71&kk=71.74",
+      "province": "Sulawesi Utara"
+    },
+    {
+      "no": 6,
+      "name": "Kota Manado",
+      "href": "data-lembaga-kotakab.php?p=71&kk=71.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=71&kk=71.71",
+      "province": "Sulawesi Utara"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Agam",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.06",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Dharmasraya",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.10",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Kepulauan Mentawai",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.09",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Lima Puluh Kota",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.07",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Padang Pariaman",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.05",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Pasaman",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.08",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Pasaman Barat",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.12",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Pesisir Selatan",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.01",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Sijunjung",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.03",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Solok",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.02",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Solok Selatan",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.11",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Tanah Datar",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.04",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 13,
+      "name": "Kota Bukittinggi",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.75",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.75",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 14,
+      "name": "Kota Padang",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.71",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 15,
+      "name": "Kota Padang Panjang",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.74",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 16,
+      "name": "Kota Pariaman",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.77",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.77",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 17,
+      "name": "Kota Payakumbuh",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.76",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.76",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 18,
+      "name": "Kota Sawahlunto",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.73",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 19,
+      "name": "Kota Solok",
+      "href": "data-lembaga-kotakab.php?p=13&kk=13.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=13&kk=13.72",
+      "province": "Sumatera Barat"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Banyuasin",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.07",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Empat Lawang",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.11",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Lahat",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.04",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Muara Enim",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.03",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Musi Banyuasin",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.06",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Musi Rawas",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.05",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Musi Rawas Utara",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.13",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Ogan Ilir",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.10",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Ogan Komering Ilir",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.02",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Ogan Komering Ulu",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.01",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Ogan Komering Ulu Selatan",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.09",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Ogan Komering Ulu Timur",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.08",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Penukal Abab Lematang Ilir",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.12",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 14,
+      "name": "Kota Lubuk Linggau",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.73",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 15,
+      "name": "Kota Pagar Alam",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.72",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 16,
+      "name": "Kota Palembang",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.71",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 17,
+      "name": "Kota Prabumulih",
+      "href": "data-lembaga-kotakab.php?p=16&kk=16.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=16&kk=16.74",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Asahan",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.09",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Batu Bara",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.19",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.19",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Deli Serdang",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.07",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 4,
+      "name": "Kabupaten Karo",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.06",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 5,
+      "name": "Kabupaten Labuhanbatu",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.10",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.10",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 6,
+      "name": "Kabupaten Labuhanbatu Selatan",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.22",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.22",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 7,
+      "name": "Kabupaten Labuhanbatu Utara",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.23",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.23",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 8,
+      "name": "Kabupaten Langkat",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.05",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 9,
+      "name": "Kabupaten Mandailing Natal",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.13",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 10,
+      "name": "Kabupaten Nias Utara",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.24",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.24",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 11,
+      "name": "Kabupaten Padang Lawas",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.21",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.21",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 12,
+      "name": "Kabupaten Serdang Bedagai",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.18",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.18",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 13,
+      "name": "Kabupaten Simalungun",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.08",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 14,
+      "name": "Kabupaten Tapanuli Selatan",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.03",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 15,
+      "name": "Kabupaten Tapanuli Tengah",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.01",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 16,
+      "name": "Kota Binjai",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.75",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.75",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 17,
+      "name": "Kota Gunungsitoli",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.78",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.78",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 18,
+      "name": "Kota Medan",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.71",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 19,
+      "name": "Kota Padangsidimpuan",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.77",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.77",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 20,
+      "name": "Kota Pematangsiantar",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.72",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 21,
+      "name": "Kota Sibolga",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.73",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 22,
+      "name": "Kota Tanjung Balai",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.74",
+      "province": "Sumatera Utara"
+    },
+    {
+      "no": 23,
+      "name": "Kota Tebing Tinggi",
+      "href": "data-lembaga-kotakab.php?p=12&kk=12.76",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=12&kk=12.76",
+      "province": "Sumatera Utara"
+    }
+  ],
+  "summary": {
+    "total_provinces": 37,
+    "total_kabupaten_kota": 411
+  }
+}

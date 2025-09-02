@@ -1,0 +1,204 @@
+{
+  "provinces": [
+    {
+      "no": 1,
+      "name": "Aceh",
+      "href": "data-lembaga-provinsi.php?p=11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=11"
+    },
+    {
+      "no": 2,
+      "name": "Bali",
+      "href": "data-lembaga-provinsi.php?p=51",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=51"
+    }
+  ],
+  "kabupaten_kota": [
+    {
+      "no": 1,
+      "name": "Kabupaten Aceh Barat Daya",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.12",
+      "province": "Aceh"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Aceh Besar",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.06",
+      "province": "Aceh"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Aceh Selatan",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.01",
+      "province": "Aceh"
+    },
+    {
+      "no": 1,
+      "name": "Kabupaten Badung",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.03",
+      "province": "Bali"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Buleleng",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.08",
+      "province": "Bali"
+    },
+    {
+      "no": 3,
+      "name": "Kabupaten Jembrana",
+      "href": "data-lembaga-kotakab.php?p=51&kk=51.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=51&kk=51.01",
+      "province": "Bali"
+    }
+  ],
+  "kecamatan": [
+    {
+      "no": 1,
+      "name": "Blang Pidie",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.01",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 2,
+      "name": "Jeumpa",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.08",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 3,
+      "name": "Lembah Sabil",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.09",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.09",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 4,
+      "name": "Manggeng",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.03",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 5,
+      "name": "Susoh",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.04",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 1,
+      "name": "Indrapuri",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.06&kc=11.06.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.06&kc=11.06.03",
+      "kabupaten_kota": "Kabupaten Aceh Besar",
+      "province": "Aceh"
+    },
+    {
+      "no": 1,
+      "name": "Labuhan Haji",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.04",
+      "kabupaten_kota": "Kabupaten Aceh Selatan",
+      "province": "Aceh"
+    },
+    {
+      "no": 2,
+      "name": "Labuhan Haji Timur",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.11",
+      "kabupaten_kota": "Kabupaten Aceh Selatan",
+      "province": "Aceh"
+    },
+    {
+      "no": 3,
+      "name": "Meukek",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.05",
+      "kabupaten_kota": "Kabupaten Aceh Selatan",
+      "province": "Aceh"
+    },
+    {
+      "no": 4,
+      "name": "Sawang",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.07",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.01&kc=11.01.07",
+      "kabupaten_kota": "Kabupaten Aceh Selatan",
+      "province": "Aceh"
+    },
+    {
+      "no": 1,
+      "name": "Kuta",
+      "href": "data-lembaga-kecamatan.php?p=51&kk=51.03&kc=51.03.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=51&kk=51.03&kc=51.03.01",
+      "kabupaten_kota": "Kabupaten Badung",
+      "province": "Bali"
+    },
+    {
+      "no": 2,
+      "name": "Kuta Selatan",
+      "href": "data-lembaga-kecamatan.php?p=51&kk=51.03&kc=51.03.05",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=51&kk=51.03&kc=51.03.05",
+      "kabupaten_kota": "Kabupaten Badung",
+      "province": "Bali"
+    },
+    {
+      "no": 3,
+      "name": "Kuta Utara",
+      "href": "data-lembaga-kecamatan.php?p=51&kk=51.03&kc=51.03.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=51&kk=51.03&kc=51.03.06",
+      "kabupaten_kota": "Kabupaten Badung",
+      "province": "Bali"
+    },
+    {
+      "no": 1,
+      "name": "Buleleng",
+      "href": "data-lembaga-kecamatan.php?p=51&kk=51.08&kc=51.08.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=51&kk=51.08&kc=51.08.06",
+      "kabupaten_kota": "Kabupaten Buleleng",
+      "province": "Bali"
+    },
+    {
+      "no": 2,
+      "name": "Seririt",
+      "href": "data-lembaga-kecamatan.php?p=51&kk=51.08&kc=51.08.02",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=51&kk=51.08&kc=51.08.02",
+      "kabupaten_kota": "Kabupaten Buleleng",
+      "province": "Bali"
+    },
+    {
+      "no": 1,
+      "name": "Melaya",
+      "href": "data-lembaga-kecamatan.php?p=51&kk=51.01&kc=51.01.04",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=51&kk=51.01&kc=51.01.04",
+      "kabupaten_kota": "Kabupaten Jembrana",
+      "province": "Bali"
+    },
+    {
+      "no": 2,
+      "name": "Negara",
+      "href": "data-lembaga-kecamatan.php?p=51&kk=51.01&kc=51.01.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=51&kk=51.01&kc=51.01.01",
+      "kabupaten_kota": "Kabupaten Jembrana",
+      "province": "Bali"
+    }
+  ],
+  "summary": {
+    "total_provinces": 2,
+    "total_kabupaten_kota": 6,
+    "total_kecamatan": 17,
+    "total_requests": 9
+  }
+}

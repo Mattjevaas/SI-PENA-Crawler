@@ -1,0 +1,342 @@
+{
+  "provinces": [
+    {
+      "no": 1,
+      "name": "Aceh",
+      "href": "data-lembaga-provinsi.php?p=11",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=11"
+    },
+    {
+      "no": 2,
+      "name": "Bali",
+      "href": "data-lembaga-provinsi.php?p=51",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=51"
+    },
+    {
+      "no": 3,
+      "name": "Banten",
+      "href": "data-lembaga-provinsi.php?p=36",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=36"
+    },
+    {
+      "no": 4,
+      "name": "Bengkulu",
+      "href": "data-lembaga-provinsi.php?p=17",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=17"
+    },
+    {
+      "no": 5,
+      "name": "Daerah Istimewa Yogyakarta",
+      "href": "data-lembaga-provinsi.php?p=34",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=34"
+    },
+    {
+      "no": 6,
+      "name": "Dki Jakarta",
+      "href": "data-lembaga-provinsi.php?p=31",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=31"
+    },
+    {
+      "no": 7,
+      "name": "Gorontalo",
+      "href": "data-lembaga-provinsi.php?p=53.15.05.2",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=53.15.05.2"
+    },
+    {
+      "no": 8,
+      "name": "Jambi",
+      "href": "data-lembaga-provinsi.php?p=15",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=15"
+    },
+    {
+      "no": 9,
+      "name": "Jawa Barat",
+      "href": "data-lembaga-provinsi.php?p=32",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=32"
+    },
+    {
+      "no": 10,
+      "name": "Jawa Tengah",
+      "href": "data-lembaga-provinsi.php?p=33",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=33"
+    },
+    {
+      "no": 11,
+      "name": "Jawa Timur",
+      "href": "data-lembaga-provinsi.php?p=35",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=35"
+    },
+    {
+      "no": 12,
+      "name": "Kalimantan Barat",
+      "href": "data-lembaga-provinsi.php?p=61",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=61"
+    },
+    {
+      "no": 13,
+      "name": "Kalimantan Selatan",
+      "href": "data-lembaga-provinsi.php?p=63",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=63"
+    },
+    {
+      "no": 14,
+      "name": "Kalimantan Tengah",
+      "href": "data-lembaga-provinsi.php?p=62",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=62"
+    },
+    {
+      "no": 15,
+      "name": "Kalimantan Timur",
+      "href": "data-lembaga-provinsi.php?p=64",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=64"
+    },
+    {
+      "no": 16,
+      "name": "Kalimantan Utara",
+      "href": "data-lembaga-provinsi.php?p=65",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=65"
+    },
+    {
+      "no": 17,
+      "name": "Kepulauan Bangka Belitung",
+      "href": "data-lembaga-provinsi.php?p=19",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=19"
+    },
+    {
+      "no": 18,
+      "name": "Kepulauan Riau",
+      "href": "data-lembaga-provinsi.php?p=21",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=21"
+    },
+    {
+      "no": 19,
+      "name": "Lampung",
+      "href": "data-lembaga-provinsi.php?p=18",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=18"
+    },
+    {
+      "no": 20,
+      "name": "Maluku",
+      "href": "data-lembaga-provinsi.php?p=81",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=81"
+    },
+    {
+      "no": 21,
+      "name": "Maluku Utara",
+      "href": "data-lembaga-provinsi.php?p=82",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=82"
+    },
+    {
+      "no": 22,
+      "name": "Nusa Tenggara Barat",
+      "href": "data-lembaga-provinsi.php?p=52",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=52"
+    },
+    {
+      "no": 23,
+      "name": "Nusa Tenggara Timur",
+      "href": "data-lembaga-provinsi.php?p=53",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=53"
+    },
+    {
+      "no": 24,
+      "name": "Papua",
+      "href": "data-lembaga-provinsi.php?p=91",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=91"
+    },
+    {
+      "no": 25,
+      "name": "Papua Barat",
+      "href": "data-lembaga-provinsi.php?p=92",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=92"
+    },
+    {
+      "no": 26,
+      "name": "Papua Barat Daya",
+      "href": "data-lembaga-provinsi.php?p=96",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=96"
+    },
+    {
+      "no": 27,
+      "name": "Papua Selatan",
+      "href": "data-lembaga-provinsi.php?p=93",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=93"
+    },
+    {
+      "no": 28,
+      "name": "Papua Tengah",
+      "href": "data-lembaga-provinsi.php?p=94",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=94"
+    },
+    {
+      "no": 29,
+      "name": "Riau",
+      "href": "data-lembaga-provinsi.php?p=14",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=14"
+    },
+    {
+      "no": 30,
+      "name": "Sulawesi Barat",
+      "href": "data-lembaga-provinsi.php?p=76",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=76"
+    },
+    {
+      "no": 31,
+      "name": "Sulawesi Selatan",
+      "href": "data-lembaga-provinsi.php?p=73",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=73"
+    },
+    {
+      "no": 32,
+      "name": "Sulawesi Tengah",
+      "href": "data-lembaga-provinsi.php?p=72",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=72"
+    },
+    {
+      "no": 33,
+      "name": "Sulawesi Tenggara",
+      "href": "data-lembaga-provinsi.php?p=74",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=74"
+    },
+    {
+      "no": 34,
+      "name": "Sulawesi Utara",
+      "href": "data-lembaga-provinsi.php?p=71",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=71"
+    },
+    {
+      "no": 35,
+      "name": "Sumatera Barat",
+      "href": "data-lembaga-provinsi.php?p=13",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=13"
+    },
+    {
+      "no": 36,
+      "name": "Sumatera Selatan",
+      "href": "data-lembaga-provinsi.php?p=16",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=16"
+    },
+    {
+      "no": 37,
+      "name": "Sumatera Utara",
+      "href": "data-lembaga-provinsi.php?p=12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-provinsi.php?p=12"
+    }
+  ],
+  "kabupaten_kota": [
+    {
+      "no": 1,
+      "name": "Kabupaten Aceh Barat Daya",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.12",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.12",
+      "province": "Aceh"
+    },
+    {
+      "no": 2,
+      "name": "Kabupaten Aceh Besar",
+      "href": "data-lembaga-kotakab.php?p=11&kk=11.06",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kotakab.php?p=11&kk=11.06",
+      "province": "Aceh"
+    }
+  ],
+  "kecamatan": [
+    {
+      "no": 1,
+      "name": "Blang Pidie",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.01",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.01",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 2,
+      "name": "Jeumpa",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.08",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.12&kc=11.12.08",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 3,
+      "name": "Indrapuri",
+      "href": "data-lembaga-kecamatan.php?p=11&kk=11.06&kc=11.06.03",
+      "full_url": "https://si-pena.com/ppa/data-referensi/data-lembaga-kecamatan.php?p=11&kk=11.06&kc=11.06.03",
+      "kabupaten_kota": "Kabupaten Aceh Besar",
+      "province": "Aceh"
+    }
+  ],
+  "lembaga": [
+    {
+      "no": 1,
+      "npsn": "69802078",
+      "nama_lembaga": "TK AISYIYAH BUSTANUL ATHFAL",
+      "alamat": "Jl At-Taqwa Komplek Mesjid At-Taqwa BlangpidieTelp. +62 852-6073-1181",
+      "inklusif": "Tidak Ada",
+      "kelurahan_desa": "Keude Siblah",
+      "status": "Terakreditasi - B",
+      "detail_link": "https://si-pena.com/ppa/data-referensi/data-lembaga-detail.php?n=69802078",
+      "kecamatan": "Blang Pidie",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 2,
+      "npsn": "69728926",
+      "nama_lembaga": "RA Jeumpa",
+      "alamat": "Desa Alue Sungai Pinang Kecamatan Jeumpa Kabupaten Aceh Barat DayaTelp. 082316413748",
+      "inklusif": "Tidak Ada",
+      "kelurahan_desa": "Kuta Jeumpa",
+      "status": "Terakreditasi - C",
+      "detail_link": "https://si-pena.com/ppa/data-referensi/data-lembaga-detail.php?n=69728926",
+      "kecamatan": "Jeumpa",
+      "kabupaten_kota": "Kabupaten Aceh Barat Daya",
+      "province": "Aceh"
+    },
+    {
+      "no": 3,
+      "npsn": "69807279",
+      "nama_lembaga": "KB JIILUL ISLAM",
+      "alamat": "Desa Reukih Dayah Kec. Indrapuri Kab. Aceh BesarTelp. 0813 6002 1028",
+      "inklusif": "Tidak Ada",
+      "kelurahan_desa": "Reukih Dayah",
+      "status": "Belum Terakreditasi",
+      "detail_link": "https://si-pena.com/ppa/data-referensi/data-lembaga-detail.php?n=69807279",
+      "kecamatan": "Indrapuri",
+      "kabupaten_kota": "Kabupaten Aceh Besar",
+      "province": "Aceh"
+    },
+    {
+      "no": 4,
+      "npsn": "698079",
+      "nama_lembaga": "KB jilul Islam,",
+      "alamat": "Jalan,Banda Aceh Medan km 24Telp. 081360021028",
+      "inklusif": "Ada",
+      "kelurahan_desa": "Reukih Dayah",
+      "status": "Belum Terakreditasi",
+      "detail_link": "https://si-pena.com/ppa/data-referensi/data-lembaga-detail.php?n=698079",
+      "kecamatan": "Indrapuri",
+      "kabupaten_kota": "Kabupaten Aceh Besar",
+      "province": "Aceh"
+    },
+    {
+      "no": 5,
+      "npsn": "10111978",
+      "nama_lembaga": "TK AISYIYAH BUSTANUL ATHFAL 1 INDRAPURI",
+      "alamat": "JALAN MEDAN-BANDA ACEH, KOMPLEK MESJID TUHA PASAR LAMA INDRAPURITelp. 082184794742",
+      "inklusif": "Tidak Ada",
+      "kelurahan_desa": "Indrapuri",
+      "status": "Terakreditasi - C",
+      "detail_link": "https://si-pena.com/ppa/data-referensi/data-lembaga-detail.php?n=10111978",
+      "kecamatan": "Indrapuri",
+      "kabupaten_kota": "Kabupaten Aceh Besar",
+      "province": "Aceh"
+    }
+  ],
+  "statistics": {
+    "provinces": 1,
+    "kabupaten_kota": 2,
+    "kecamatan": 3,
+    "lembaga": 5,
+    "requests": 7
+  }
+}
